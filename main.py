@@ -1,13 +1,7 @@
-from database import test_connection
+from importer import import_products
 
 def main():
-    print("🚀 Affiliate Product Radar")
-    print("Menghubungkan ke Supabase...")
-
-    if test_connection():
-        print("✅ Berhasil terhubung ke Supabase!")
-    else:
-        print("❌ Gagal terhubung ke Supabase!")
+    import_products()
 
 if __name__ == "__main__":
     main()
